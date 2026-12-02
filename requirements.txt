@@ -1,0 +1,6 @@
+
+aiogram>=3.22,<4
+aiohttp>=3.12,<4
+cryptography>=44,<47
+psutil>=7.1,<8
+python-dotenv>=1.1,<2
